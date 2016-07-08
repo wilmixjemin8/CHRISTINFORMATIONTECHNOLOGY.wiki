@@ -2,7 +2,7 @@ Welcome to the CHRISTINFORMATIONTECHNOLOGY wiki!
 ==================================================
 
 # CHRISTINFORMATIONTECHNOLOGY
-ChristInformationtechnology(CIT)  has  cross technologies  like  JAS, and  JSWORD
+ChristInformationtechnology(CIT)  has  cross technologies  like   and  JSWORD
 
 A)  CIT  is  based  on  Most  powerful  advanced business (EG) to overtake  competitors..
 
