@@ -2,6 +2,8 @@ Welcome to the CHRISTINFORMATIONTECHNOLOGY wiki!
 ==================================================
 
 # CHRISTINFORMATIONTECHNOLOGY
+==============================
+
 ChristInformationtechnology(CIT)  has  cross technologies  like   and  JSWORD
 
 A)  CIT  is  based  on  Most  powerful  advanced business (EG) to overtake  competitors..
@@ -12,7 +14,7 @@ C) All  Technologies  are  one  for CIT.
 
 d)  CIT  is   based  on unity and  truth.
 
-e)  It  Total  Assests is considered as  infinitve..
+e)  It  Total  Assets is considered as  infinitive..
 
 
-
+Note :JSWORD,JAS is came through the wisdom of jesus christ and what we tested.
